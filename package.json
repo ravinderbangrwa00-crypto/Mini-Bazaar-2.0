@@ -1,0 +1,15 @@
+{
+  "name": "mini-bazaar-secure-backend",
+  "version": "1.0.0",
+  "description": "Free open-source Express + PostgreSQL backend for Mini Bazaar live face verification, device auth, anti-fraud, and CRM.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "pg": "^8.13.1"
+  }
+}
